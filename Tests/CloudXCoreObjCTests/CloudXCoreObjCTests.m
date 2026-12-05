@@ -7,7 +7,7 @@
 @implementation CloudXCoreObjCTests
 
 - (void)testFrameworkIsLinked {
-    XCTAssertEqualObjects(CloudXCore.shared.sdkVersion, @"3.13.0");
+    XCTAssertEqualObjects(CloudXCore.shared.sdkVersion, @"3.14.0");
 }
 
 @end
