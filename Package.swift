@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CloudXCore",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-core/releases/download/binary/3.13.0/CloudXCore.xcframework.zip",
-            checksum: "168a5839f4d97c567115c058b9245b59b401fb1aacae40d9576cdaf7c426397c"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-core/releases/download/binary/3.14.0/CloudXCore.xcframework.zip",
+            checksum: "fe20a52d81745e6a0579356a5f3f2999e60824b7180a46a6f7dbe65061576d8b"
         ),
         .testTarget(
             name: "CloudXCoreSwiftTests",
